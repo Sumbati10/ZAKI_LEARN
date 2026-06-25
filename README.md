@@ -5,7 +5,7 @@
 **Track:** Idea Track (Pre-Venture)  
 **Sector:** EdTech - AI & Machine Learning
 
-## 🌍 Problem Statement
+## Problem Statement
 
 African students face significant educational challenges:
 
@@ -15,7 +15,7 @@ African students face significant educational challenges:
 - **Limited internet connectivity** in rural areas preventing access to online learning
 - **Skills mismatch** between education and African job market demands
 
-## 💡 Solution
+##  Solution
 
 **Zaki Learn** is an AI-powered adaptive learning platform specifically designed for African students:
 
@@ -84,28 +84,28 @@ npm run build
 
 **Live Demo:** http://localhost:5173
 
-## 🎯 AWIEF 2026 Alignment
+## AWIEF 2026 Alignment
 
 ### Theme Fit: "Deep Roots. Digital Futures"
 
-✅ **Deep Roots:** African context, local case studies, cultural relevance  
-✅ **Digital Futures:** AI-powered, offline-first, modern technology stack  
-✅ **Deep Technology:** Machine learning algorithms, adaptive learning systems  
-✅ **African-Led:** Built by Africans for African markets
+ **Deep Roots:** African context, local case studies, cultural relevance  
+ **Digital Futures:** AI-powered, offline-first, modern technology stack  
+ **Deep Technology:** Machine learning algorithms, adaptive learning systems  
+ **African-Led:** Built by Africans for African markets
 
 ### Idea Track Requirements Met
 
-✅ Compelling concept with problem understanding  
-✅ Prototype/proof-of-concept ready (live demo available)  
-✅ Under 18 months operating (pre-venture stage)  
-✅ Solo founder/small team structure
+ Compelling concept with problem understanding  
+ Prototype/proof-of-concept ready (live demo available)  
+ Under 18 months operating (pre-venture stage)  
+ Solo founder/small team structure
 
 ### Priority Sector: EdTech (AI & Machine Learning)
 
-✅ Personalized AI learning tools  
-✅ Predictive analytics for skill gaps  
-✅ Natural language processing for content analysis  
-✅ Machine learning for adaptive difficulty
+ Personalized AI learning tools  
+ Predictive analytics for skill gaps  
+ Natural language processing for content analysis  
+ Machine learning for adaptive difficulty
 
 Built for the AWIEF Pitch n Grow 2026 competition  
 Theme: Deep Roots. Digital Futures  
